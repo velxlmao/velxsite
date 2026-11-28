@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en" class="h-full antialiased">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velobots</title>
+  <meta name="description" content="meet velobots, the cheapest, best photonbots for gorilla tag. orbit, emote, or create synchronised formations to troll lobbies. constant updates." />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..700&amp;display=swap" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="https://cdn.sell.app/embed/style.css" />
+  <style>
+    :root {
+      --purple-bg: #140c22;
+      --purple-light: #ecd9ff;
+      --purple-mid: #c195ff;
+      --purple-dark: #8751d9;
+    }
+    body.site-body { background-color: var(--purple-bg); }
+    body.site-body, body.site-body * { font-family: Fredoka, system-ui, sans-serif; }
+    #constellations { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+    .site-body main { position: relative; }
+    .site-body .store-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+      align-content: center;
+      align-items: center;
+      gap: 3rem;
+      width: min(100%, 78rem);
+      min-height: 100svh;
+      margin-inline: auto;
+      padding: 4rem clamp(1rem, 5vw, 4rem);
+    }
+    .store-layout .hero-wordmark, .store-layout .hero-links { justify-content: center; }
+    @media (max-width: 48rem) {
+      .site-body .store-layout { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+    }
+    .hero-content { container-type: inline-size; }
+    .site-body .hero-wordmark { font-size: min(10vw, 112px); font-size: 15cqw; line-height: 1.2; }
+    .site-body .wave-letter {
+      background-image: linear-gradient(var(--purple-light), var(--purple-mid), var(--purple-dark));
+    }
+    #photon .photon-panel {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      align-items: center;
+      gap: 1.5rem;
+      padding: clamp(1rem, 3vw, 2rem);
+      border-color: var(--purple-dark);
+      background: transparent;
+      backdrop-filter: none;
+    }
+    #photon .photon-title {
+      background: none;
+      -webkit-text-fill-color: var(--purple-light);
+      filter: none;
+    }
+    #photon .photon-steam { margin-top: .75rem; max-width: none; text-align: left; color: var(--purple-light); }
+    #photon .btn-primary {
+      background: transparent;
+      border: 1px solid var(--purple-dark);
+      color: var(--purple-light);
+      box-shadow: none;
+    }
+    #photon .btn-primary:hover { background: var(--purple-dark); }
+    #photon .btn-primary:focus-visible { outline: 2px solid var(--purple-light); outline-offset: 3px; }
+    @media (max-width: 40rem) {
+      #photon .photon-panel { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
+
+</head>
+<body class="site-body flex min-h-full flex-col bg-[#060e1a] text-white">
+
+  <canvas id="constellations" aria-hidden="true"></canvas>
+
+
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[60] focus:rounded-lg focus:bg-[#83D6FC] focus:px-4 focus:py-2 focus:font-semibold focus:text-black">Skip to main content</a>
+
+  <main id="main" class="store-layout">
+
+    <!-- HERO -->
+    <section class="relative">
+      <div class="mx-auto w-full max-w-[1200px]">
+        <div class="hero-content relative mx-auto flex w-full max-w-[680px] flex-col items-center text-center">
+          <h1 aria-label="Velobots" class="hero-wordmark relative mt-1 flex w-full items-start justify-center font-extrabold tracking-[-0.04em] [text-shadow:none]">
+            <span aria-hidden="true" class="wave-letter bg-gradient-to-b from-[#EAF9FF] via-[#83D6FC] to-[#2563EB] bg-clip-text pb-[0.08em] text-transparent" style="animation-delay:0s">V</span>
+            <span aria-hidden="true" class="wave-letter bg-gradient-to-b from-[#EAF9FF] via-[#83D6FC] to-[#2563EB] bg-clip-text pb-[0.08em] text-transparent" style="animation-delay:0.5s">E</span>
+            <span aria-hidden="true" class="wave-letter bg-gradient-to-b from-[#EAF9FF] via-[#83D6FC] to-[#2563EB] bg-clip-text pb-[0.08em] text-transparent" style="animation-delay:1s">L</span>
+            <span aria-hidden="true" class="wave-letter bg-gradient-to-b from-[#EAF9FF] via-[#83D6FC] to-[#2563EB] bg-clip-text pb-[0.08em] text-transparent" style="animation-delay:1.5s">O</span>
+            <span aria-hidden="true" class="wave-letter bg-gradient-to-b from-[#EAF9FF] via-[#83D6FC] to-[#2563EB] bg-clip-text pb-[0.08em] text-transparent" style="animation-delay:2s">B</span>
+            <span aria-hidden="true" class="wave-letter bg-gradient-to-b from-[#EAF9FF] via-[#83D6FC] to-[#2563EB] bg-clip-text pb-[0.08em] text-transparent" style="animation-delay:2.5s">O</span>
+            <span aria-hidden="true" class="wave-letter bg-gradient-to-b from-[#EAF9FF] via-[#83D6FC] to-[#2563EB] bg-clip-text pb-[0.08em] text-transparent" style="animation-delay:3s">T</span>
+            <span aria-hidden="true" class="wave-letter bg-gradient-to-b from-[#EAF9FF] via-[#83D6FC] to-[#2563EB] bg-clip-text pb-[0.08em] text-transparent" style="animation-delay:3.5s">S</span>
+          </h1>
+
+          <div class="hero-links relative mt-6 flex w-full flex-wrap items-center gap-3">
+            <a href="https://discord.gg/sfeNHS7BuU" class="inline-flex w-[160px] items-center justify-center rounded-full border border-white/10 bg-white/[0.04] px-7 py-3 text-sm font-semibold text-white transition-colors hover:border-white/15 hover:bg-white/[0.08]">Discord</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CRASHER / ORBITAL CRASHER — tokens -->
+    
+
+    <!-- VELOBOTS — .photon-* rules live in styles.src.css / css/site.css -->
+    <section id="photon" class="relative">
+      <div class="mx-auto w-full max-w-[1100px]">
+        <div class="photon-panel relative overflow-hidden rounded-[20px] border">
+          <div>
+            <h2 class="photon-title text-3xl font-extrabold tracking-tight bg-clip-text text-transparent">Get access</h2>
+            <p class="mt-4 text-sm leading-relaxed text-zinc-200">meet velobots, the cheapest, best photonbots for gorilla tag. orbit, emote, or create synchronised formations to troll lobbies. constant updates.</p>
+                <p class="photon-steam">steam accounts are not provided. you need steam accounts with username, password and their mafile</p>
+          </div>
+          <div>
+            <div class="text-base font-extrabold">Lifetime access</div>
+            <button type="button" class="btn-primary mt-4 inline-flex w-full cursor-pointer justify-center rounded-xl py-2.5 text-xs font-bold" data-sell-store="86726" data-sell-product="394546" data-sell-darkmode="true">Buy now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/site.js" defer></script>
+  <script src="https://cdn.sell.app/embed/script.js" type="module"></script>
+</body>
+</html>
